@@ -1,9 +1,7 @@
 name:bibi fathima
 branch:ISE
 USN:4mu25is043
-<<<<<<< HEAD
 phone no:123456789
+college:MRIT
 
-=======
-ph no:1234567899
->>>>>>> feature-branch
+
